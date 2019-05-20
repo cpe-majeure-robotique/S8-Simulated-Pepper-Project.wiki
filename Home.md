@@ -13,12 +13,22 @@ The project environment is composed of:
 
 - Set a simulated world with at least: 
   - A Pepper robot
-  - A main table with: 
+  - A main table (known position) with: 
     - 3 recognizable objects among the [coco dataset](http://cocodataset.org/#explore) and mounted on a totem
     - 3 known locations were to place objects (on their totem)
     - A random attribution of the objects on the 3 locations
   - 3 known and different (color, type, ...) storage locations (box, crate, shelf, table, ...)
 - Create an Human-Robot interface (tablet + .top file) with the following scenario:
   - Ask (qichat and/or tablet) the robot to take an object and to place it in one of the storage location
+- Do the following tasks:
+  - Move in front of the main table (open loop)
 
 - With a simulated Pepper Robot, you will: 
+  - Move in front of the main table
+  - Take a picture of the objects
+  - Send the picture to [the coco service of Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO) and get back the category and the location of each object 
+  - Deduce which object is in which location
+  - Grab the object (by the totem) asked by the user
+  - Move to the storage location asked by the user
+  - Release the object in/on the storage location
+
