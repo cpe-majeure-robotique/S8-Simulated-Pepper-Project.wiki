@@ -9,7 +9,7 @@ The project environment is composed of:
 - The wrapper [naoqibulletWrapper]() in order to use qibullet through a naoqi instance
 
 
-## What are you going to do ?
+## Project main topic ( What you are going to do )
 
 - Set a simulated world with at least: 
   - A Pepper robot
@@ -32,3 +32,9 @@ The project environment is composed of:
   - Move to the storage location asked by the user
   - Release the object in/on the storage location
 
+## Assessment and Bonus
+Developping the project main topic allow you to get the mark 12/20. 
+However you can add points with one or more of the following contribution:
+* Contribution to [python_pepper_kinematics](https://github.com/sugarsweetrobotics/python_pepper_kinematics) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
+* Contribution to [qibullet](https://github.com/ProtolabSBRE/qibullet) __[up to 8 points]__ : Add ultrasound sonar to the robot
+* Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
