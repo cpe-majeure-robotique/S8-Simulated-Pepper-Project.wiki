@@ -47,7 +47,7 @@ Read [totem_duck.urdf]() in a text editor (with xml color syntax) and try to und
 
 
 ### Manage collision with mesh files
-If you use a mesh file for an object, you will need in some case (e.g: object to grasp, containers) to generate another mesh (convex decomposition) for the collision. [Check here to understand](https://github.com/kmammou/v-hacd).
+If you use a mesh file for an object, you will need in some case (e.g: object to grasp, containers) to generate another mesh (convex decomposition) for the collision. [Check here to understand](https://github.com/kmammou/v-hacd#why-do-we-need-approximate-convex-decomposition).
 To do so, go in the [tools/OBJ Convex Hull Decomposition]() folder in your terminal an write this:
 ```bash
 ./vHACD_to_OBJ.sh input_file.obj output_file.obj
