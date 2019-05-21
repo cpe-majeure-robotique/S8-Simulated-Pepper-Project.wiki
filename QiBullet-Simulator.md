@@ -12,13 +12,23 @@ cd qibullet
 python setup.py install --user
 ```
 
-## Objects
+## Doc and examples
+
+Please refer to [the official wiki of qibullet](https://github.com/ProtolabSBRE/qibullet/wiki) and to [code examples](https://github.com/ProtolabSBRE/qibullet/tree/master/examples). Find the rest of the API in the API documentation [link in the wiki](https://github.com/ProtolabSBRE/qibullet/wiki)
+
+
+## Objects in the simulator
+
+### Existing objects
 
 Existing objects can be found at this location : 
 ```bash
 ~/.local/lib/python2.7/site-packages/pybullet-2.5.0-py2.7-linux-x86_64.egg/pybullet_data
 ```
-Read URDF files in a text editor (with xml color syntax) and try to understand the tags : 
+
+### Understand URDF files
+
+Read [totem_duck.urdf]() in a text editor (with xml color syntax) and try to understand the tags : 
 - link
   - visual
     - mesh
@@ -29,10 +39,19 @@ Read URDF files in a text editor (with xml color syntax) and try to understand t
     - inertia
 - joint
 
-## Doc and examples
+### Create/Add a new object
+- If you build an object made of simple shapes, just use the URDF descirption in a new URDF file
+- You can also call a mesh file (DAE, OBJ, STL) with the URDF mesh tag.
+  - You can find such files on different websites like [free3d](https://free3d.com/)
+- You can access those file by giving their path to the __pybullet__ method ```setAdditionalSearchPath()```
 
-Please refer to [the official wiki of qibullet](https://github.com/ProtolabSBRE/qibullet/wiki) and to [code examples](https://github.com/ProtolabSBRE/qibullet/tree/master/examples). Find the rest of the API in the API documentation [link in the wiki](https://github.com/ProtolabSBRE/qibullet/wiki)
 
-
+### Manage collision with mesh files
+If you use a mesh file for an object, you will need in some case to generate another mesh (convex decomposition) for the collision. [Check here to understand](https://github.com/kmammou/v-hacd).
+To do so, go in the [tools/OBJ Convex Hull Decomposition] folder in your terminal an write this:
+```bash
+./vHACD_to_OBJ.sh input_file.obj output_file.obj
+```
+For more information check the README
 
 
