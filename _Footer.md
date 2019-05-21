@@ -1,0 +1,1 @@
+This content cannot be used in a payed training, except in CPE Lyon
