@@ -42,4 +42,21 @@ However you can add points with one or more of the following contribution:
 5. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__ 
 6. Manipulate objects without the totem __[up to 3 points]__ 
 7. Make it work on the real robot __[up to 2 points]__ 
+8. Give back and introduce the projet the 11th of June __[0.5 points]__ 
+
+
+## Work to give back
+- A 30s video on your youtube channel
+- Your code commented and nicely architectured
+- A presentation support of your work (pdf/ppt/pptx)
+  - Introduction with your screenshots (physical environment and HRI)
+  - show your video
+  - describe an algorithm (e.g. find object location)
+  - explain your bonus work
+  - Individual repartition (who did what and how much)
+- A Readme file with:
+  - Team member names
+  - youtube link(s)
+  - sources
+  - Bonus number(s) with its/their status (e.g. draft, almost done, done)
 
