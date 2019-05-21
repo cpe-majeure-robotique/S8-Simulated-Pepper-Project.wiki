@@ -38,4 +38,8 @@ However you can add points with one or more of the following contribution:
 * Contribution to [python_pepper_kinematics](https://github.com/sugarsweetrobotics/python_pepper_kinematics) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
 * Contribution to [qibullet](https://github.com/ProtolabSBRE/qibullet) __[up to 8 points]__ : Add ultrasound (sonar) to the robot
 * Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
-* Replace Algoritmia by your own webservice server __[up to 6 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
+* Replace Algoritmia by your own webservice server __[up to 5 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
+* Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__ 
+* Manipulate objects without the totem __[up to 3 points]__ 
+* Make it work on the real robot __[up to 2 points]__ 
+
