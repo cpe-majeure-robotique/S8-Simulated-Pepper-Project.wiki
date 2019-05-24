@@ -28,14 +28,14 @@ The project environment is composed of:
   - Take a picture of the objects
   - Send the picture to [the coco service of Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO) and get back the category and the location of each object 
   - Deduce which object is in which location
-  - Grab the object (by the totem) asked by the user
+  - Grab (you can use [python_pepper_kinematics](https://github.com/m0rph03nix/python_pepper_kinematics)the object (by the totem) asked by the user
   - Move to the storage location asked by the user
   - Release the object in/on the storage location
 
 ## Assessment and Bonus
 Developping the project main topic allow you to get the mark 12/20. 
 However you can add points with one or more of the following contribution:
-1. Contribution to [python_pepper_kinematics](https://github.com/sugarsweetrobotics/python_pepper_kinematics) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
+1. Contribution to [python_pepper_kinematics](https://github.com/m0rph03nix/python_pepper_kinematics) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
 2. Contribution to [qibullet](https://github.com/ProtolabSBRE/qibullet) __[up to 8 points]__ : Add bumpers and ultrasound (sonar) to the robot
 3. Display the [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) web page into the simulated robot tablet (with tactile) __[up to 8 points]__
 4. Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
