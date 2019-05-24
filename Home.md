@@ -6,7 +6,7 @@ The project environment is composed of:
 - [qibullet](https://github.com/ProtolabSBRE/qibullet) to simulate the pepper in a physical world. 
 - [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) to simulate the tablet in a web browserand perform human-robot interaction
 - Naoqi (the pepper robot middelware)
-- The wrapper [naoqibulletWrapper]() in order to use qibullet through a naoqi instance
+- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) (__/!\ released the 3rd of June 2019__) in order to use qibullet through a naoqi instance
 
 
 ## Project main topic ( What you are going to do )
