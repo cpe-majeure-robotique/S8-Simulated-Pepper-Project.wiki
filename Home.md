@@ -28,7 +28,7 @@ The project environment is composed of:
   - Take a picture of the objects
   - Send the picture to [the coco service of Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO) and get back the category and the location of each object 
   - Deduce which object is in which location
-  - Grab (you can use [python_pepper_kinematics](https://github.com/m0rph03nix/python_pepper_kinematics)the object (by the totem) asked by the user
+  - Grab (you can use [python_pepper_kinematics](https://github.com/m0rph03nix/python_pepper_kinematics)) the object (by the totem) asked by the user
   - Move to the storage location asked by the user
   - Release the object in/on the storage location
 
