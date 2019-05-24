@@ -37,12 +37,13 @@ Developping the project main topic allow you to get the mark 12/20.
 However you can add points with one or more of the following contribution:
 1. Contribution to [python_pepper_kinematics](https://github.com/sugarsweetrobotics/python_pepper_kinematics) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
 2. Contribution to [qibullet](https://github.com/ProtolabSBRE/qibullet) __[up to 8 points]__ : Add bumpers and ultrasound (sonar) to the robot
-3. Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
-4. Replace Algoritmia by your own webservice server __[up to 5 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
-5. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__ 
-6. Manipulate objects without the totem __[up to 3 points]__ 
-7. Make it work on the real robot __[up to 2 points]__ 
-8. Give back and introduce the projet the 11th of June __[0.5 points]__ 
+3. Display the [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) web page into the simulated robot tablet (with tactile) __[up to 8 points]__
+4. Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
+5. Replace Algoritmia by your own webservice server __[up to 5 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
+6. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__ 
+7. Manipulate objects without the totem __[up to 3 points]__ 
+8. Make it work on the real robot __[up to 2 points]__ 
+9. Give back and introduce the projet the 11th of June __[0.5 points]__ 
 
 
 ## Work to give back
