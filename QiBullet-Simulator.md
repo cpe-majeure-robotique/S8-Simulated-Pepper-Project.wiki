@@ -58,4 +58,11 @@ To do so, go in the [tools/OBJ Convex Hull Decomposition](https://github.com/cpe
 ```
 For more information check the README
 
+:warning: If you see in the log the following statement
+```bash
+Error: Object does not have geometry data
+```
+please follow those steps:
+- import tmp.wrl (same path than vHACD_to_OBJ.sh) in Blender
+- in Blender, export it in obj file
 
