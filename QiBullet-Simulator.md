@@ -21,7 +21,11 @@ Please refer to [the official wiki of qibullet](https://github.com/ProtolabSBRE/
 
 ### Existing objects
 
-Existing objects can be found at this location : 
+Existing objects can be found at this location: 
+```bash
+/softwares/INFO/Pepper/python/python-2.7.16/lib/python2.7/site-packages/pybullet_data
+```
+or (if you installed qibullet in your user session):
 ```bash
 ~/.local/lib/python2.7/site-packages/pybullet-2.5.0-py2.7-linux-x86_64.egg/pybullet_data
 ```
