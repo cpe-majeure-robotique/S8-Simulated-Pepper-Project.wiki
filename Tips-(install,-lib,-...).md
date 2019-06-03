@@ -1,3 +1,6 @@
+# VM with everything installed and configured
+[download here](https://tiny.cc/vm_rob_cpe)
+
 # Python 
 
 On the CPE computers, benefit of the right version of python with preinstalled python packages (qibullet, algorithmia, ...) by adding the folowing lines to your .bashrc file: 
