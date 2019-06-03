@@ -7,7 +7,7 @@ The project environment is composed of:
 - [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) to simulate the tablet in a web browserand perform human-robot interaction
 - [webservices ObjectDetection Coco on Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO)
 - Naoqi (the pepper robot middelware)
-- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) (__/!\ released the 3rd of June 2019__) in order to use qibullet through a naoqi instance
+- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) (__/!\ released the 4th of June 2019__) in order to use qibullet through a naoqi instance
 
 
 ## Project main topic ( What you are going to do )
