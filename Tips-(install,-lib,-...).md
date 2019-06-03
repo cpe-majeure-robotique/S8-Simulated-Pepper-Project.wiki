@@ -1,6 +1,6 @@
 # VM with everything installed and configured
-[download here](https://tiny.cc/vm_rob_cpe) ( :warning: password required! Ask your teacher)
-Look at the softbankRobotics folder in /home/tp
+* [download here](https://tiny.cc/vm_rob_cpe) ( :warning: password required! Ask your teacher)
+* Look at the softbankRobotics folder in /home/tp
 
 
 # Python 
