@@ -70,19 +70,19 @@ However you can add points with one or more of the following contribution:
 
 SCHEDULE
 
-SLOT  | GROUP
-------------- | -------------
-11th 14H30  | PATOLE, MALLENCOURT, RAMADOUR, LECONTE
-11th 14H30  | Content Cell
-11th 15H00   | LABORDE, GRELLIER, LAGANIER
-11th 15H30   | Content Cell 
-11th 16H00   | Content Cell 
-11th 16H30   | GRAEFF, BERNARD, MOUSSA
-12th 8H30   | Content Cell
-12th 9H00   | Content Cell
-12th 9H30   | Content Cell
-12th 10H00   | HONEGGER, PASSEMARD, GUY
-12th 10H30   | BOUQUET, JAY, ODET
-12th 11H00   | Content Cell
-12th 11H30   | Content Cell
+SLOT  | ROOM | GROUP
+------------- | ------------- | -------------
+11th 14H30  | C223 | PATOLE, MALLENCOURT, RAMADOUR, LECONTE
+11th 14H30  | C223 | -
+11th 15H00   | C223 | 
+11th 15H30   | C223 | - 
+11th 16H00   | C223 | -
+11th 16H30   | C223 | GRAEFF, BERNARD, MOUSSA
+12th 8H30   | G102 | LABORDE, GRELLIER, LAGANIER
+12th 9H00   | G102 | -
+12th 9H30   | G102 | -
+12th 10H00   | G102 | HONEGGER, PASSEMARD, GUY
+12th 10H30   | G102 | BOUQUET, JAY, ODET
+12th 11H00   | G102 | -
+12th 11H30   | G102 | -
 
