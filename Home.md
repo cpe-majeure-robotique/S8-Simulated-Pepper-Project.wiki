@@ -58,10 +58,10 @@ However you can add points with one or more of the following contribution:
 - A Readme file with:
   - Team member names
   - youtube link(s)
-  - **edited the 11tf of June** : github link (optional)
+  - **edited the 11th of June** : github link (optional)
   - sources
   - Bonus number(s) with its/their status (e.g. draft, almost done, done)
 
-- **edited the 11tf of June** : [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
-- **edited the 11tf of June** : Presentation : 4 minutes per person + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
+- **edited the 11th of June** : [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
+- **edited the 11th of June** : Presentation : 4 minutes per person + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
 
