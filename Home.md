@@ -62,25 +62,27 @@ However you can add points with one or more of the following contribution:
   - sources
   - Bonus number(s) with its/their status (e.g. draft, almost done, done)
 
-- **edited the 11th of June** : [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
-- **edited the 11th of June** : Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
-- **edited the 11th of June** : [**SUBMIT YOUR WOR HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
+**edited the 11th of June** :
+- [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
+- Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
+- [**SUBMIT YOUR WORK HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
+- If you introduce your work the **11th**, you must submit your work **before 2pm**. If you introduce your work the **12th**, you must submit your work **before 8am**
 
 SCHEDULE
 
 SLOT  | GROUP
 ------------- | -------------
+11th 14H30  | PATOLE, MALLENCOURT, RAMADOUR, LECONTE
 11th 14H30  | Content Cell
-11th 15H00   | Content Cell
+11th 15H00   | LABORDE, GRELLIER, LAGANIER
 11th 15H30   | Content Cell 
 11th 16H00   | Content Cell 
-11th 16H30   | Content Cell
-11th 17H00   | Content Cell
+11th 16H30   | GRAEFF, BERNARD, MOUSSA
 12th 8H30   | Content Cell
 12th 9H00   | Content Cell
 12th 9H30   | Content Cell
-12th 10H00   | Content Cell
-12th 10H30   | Content Cell
+12th 10H00   | HONEGGER, PASSEMARD, GUY
+12th 10H30   | BOUQUET, JAY, ODET
 12th 11H00   | Content Cell
 12th 11H30   | Content Cell
 
