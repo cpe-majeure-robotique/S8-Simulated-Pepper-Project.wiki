@@ -66,7 +66,7 @@ However you can add points with one or more of the following contribution:
 - [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
 - Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
 - [**SUBMIT YOUR WORK HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
-- If you introduce your work the **11th**, you must submit your work **before 2pm**. If you introduce your work the **12th**, you must submit your work **before 8am**
+- If you introduce your work the **11th**, you must submit your work the 11th **before 2pm**. If you introduce your work the **12th**, you must submit your work the 12th **before 8am**
 
 SCHEDULE
 
