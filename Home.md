@@ -64,6 +64,7 @@ However you can add points with one or more of the following contribution:
 
 - **edited the 11th of June** : [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
 - **edited the 11th of June** : Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
+- **edited the 11th of June** : [**SUBMIT YOUR WOR HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
 
 SCHEDULE
 
