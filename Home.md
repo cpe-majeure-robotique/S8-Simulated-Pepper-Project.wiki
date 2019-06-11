@@ -58,6 +58,7 @@ However you can add points with one or more of the following contribution:
 - A Readme file with:
   - Team member names
   - youtube link(s)
+  - **edited the 11tf of June** : github link (optional)
   - sources
   - Bonus number(s) with its/their status (e.g. draft, almost done, done)
 
