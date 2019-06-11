@@ -65,3 +65,21 @@ However you can add points with one or more of the following contribution:
 - **edited the 11th of June** : [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
 - **edited the 11th of June** : Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
 
+SCHEDULE
+
+SLOT  | GROUP
+------------- | -------------
+11th 14H30  | Content Cell
+11th 15H00   | Content Cell
+11th 15H30   | Content Cell 
+11th 16H00   | Content Cell 
+11th 16H30   | Content Cell
+11th 17H00   | Content Cell
+12th 8H30   | Content Cell
+12th 9H00   | Content Cell
+12th 9H30   | Content Cell
+12th 10H00   | Content Cell
+12th 10H30   | Content Cell
+12th 11H00   | Content Cell
+12th 11H30   | Content Cell
+
