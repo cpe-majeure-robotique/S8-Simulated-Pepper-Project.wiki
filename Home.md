@@ -68,7 +68,7 @@ However you can add points with one or more of the following contribution:
 - [**SUBMIT YOUR WORK HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
 - If you introduce your work the **11th**, you must submit your work the 11th **before 2pm**. If you introduce your work the **12th**, you must submit your work the 12th **before 8am**
 
-SCHEDULE
+## SCHEDULE
 
 SLOT  | ROOM | GROUP
 ------------- | ------------- | -------------
@@ -80,7 +80,8 @@ SLOT  | ROOM | GROUP
 11th 16H30   | C223 | GRAEFF, BERNARD, MOUSSA
 11th 17H00   | C223 | BLASCO, MATHOU, BLANCHIN, FALLOURD
 12th 8H30   | G102 | LABORDE, GRELLIER, LAGANIER
-12th 9H00   | G102 | BRIAND, JANNIN, PORRET,MARTINEZ
+12th 9H00   | G102 | -
+12th 9H30   | G102 | BRIAND, JANNIN, PORRET,MARTINEZ
 12th 10H00   | G102 | HONEGGER, PASSEMARD, GUY
 12th 10H30   | G102 | BOUQUET, JAY, ODET
 12th 11H00   | G102 | TRAVERSE, PTP, CARON
