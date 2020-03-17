@@ -7,7 +7,7 @@ The project environment is composed of:
 - [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) to simulate the tablet in a web browserand perform human-robot interaction
 - [webservices ObjectDetection Coco on Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO)
 - Naoqi (the pepper robot middelware)
-- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) (__/!\ released the 4th of June 2019__) in order to use qibullet through a naoqi instance
+- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) in order to use qibullet through a naoqi instance
 
 
 ## Project main topic ( What you are going to do )
@@ -72,18 +72,6 @@ However you can add points with one or more of the following contribution:
 
 SLOT  | ROOM | GROUP
 ------------- | ------------- | -------------
-11th 14H00  | C223 | PATOLE, MALLENCOURT, RAMADOUR, LECONTE
-11th 14H30  | C223 | -
-11th 15H00   | C223 | FRANCOIS, LECOCQ, REBOULET
-11th 15H30   | C223 | BLASCO, MATHOU, BLANCHIN, FALLOURD
-11th 16H00   | C223 | -
-11th 16H30   | C223 | GRAEFF, BERNARD, MOUSSA
-11th 17H00   | C223 | -
-12th 8H30   | G102 | LABORDE, GRELLIER, LAGANIER
-12th 9H00   | G102 | -
-12th 9H30   | G102 | BRIAND, JANNIN, PORRET,MARTINEZ
-12th 10H00   | G102 | HONEGGER, PASSEMARD, GUY
-12th 10H30   | G102 | BOUQUET, JAY, ODET
-12th 11H00   | G102 | TRAVERSE, PTP, CARON
-12th 11H30   | G102 | NAVAS, ARROYO ?
+- |- | -
+
 
