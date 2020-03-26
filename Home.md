@@ -7,7 +7,7 @@ The project environment is composed of:
 - [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) to simulate the tablet in a web browserand perform human-robot interaction
 - [webservices ObjectDetection Coco on Algorithmia](https://algorithmia.com/algorithms/deeplearning/ObjectDetectionCOCO)
 - Naoqi (the pepper robot middelware)
-- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) in order to use qibullet through a naoqi instance
+- Option : The wrapper [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) in order to use qibullet through a naoqi instance ( :warning: Experimental )
 
 
 ## Project main topic ( What you are going to do )
@@ -33,45 +33,63 @@ The project environment is composed of:
   - Release the object in/on the storage location
 
 ## Assessment and Bonus
-Developping the project main topic allow you to get the mark 12/20. 
+Developping the project main topic allow you to get the mark **9/20**.  
 However you can add points with one or more of the following contribution:
-1. Contribution to [python_pepper_kinematics](https://github.com/cpe-majeure-robotique/python_pepper_kinematics.git) __[up to 8 points]__ : Add orientation, body limits, approximate nearest available invert kinematics
-2. Contribution to [qibullet](https://github.com/cpe-majeure-robotique/qibullet.git) __[up to 8 points]__ : Add bumpers and ultrasound (sonar) to the robot
-3. Display the [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) web page into the simulated robot tablet (with tactile) __[up to 8 points]__
-4. Make a beautiful usecase __[up to 6 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
-5. Replace Algoritmia by your own webservice server __[up to 5 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
-6. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__ 
-7. Manipulate objects without the totem __[up to 3 points]__ 
-8. Make it work on the real robot __[up to 2 points]__ 
-9. Give back and introduce the projet the 11th of June __[0.5 points]__ 
 
+1. Contribution to [python_pepper_kinematics](https://github.com/cpe-majeure-robotique/python_pepper_kinematics.git) __[up to 9 points]__ : Add orientation, body limits, approximate nearest available invert kinematics  
+     
+2. Contribution to [qibullet](https://github.com/cpe-majeure-robotique/qibullet.git) __[up to 9 points]__ : Add bumpers and ultrasound (sonar) to the robot
+   
+3. Display the [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) web page into the simulated robot tablet (with tactile) __[up to 8 points]__
+
+4. Contribute to [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) __[up to 7 points]__
+
+5. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__
+
+6. Contribution to [qibullet](https://github.com/cpe-majeure-robotique/qibullet.git) __[up to 2 points]__ : Add voice synthesis
+
+7. Make a beautiful usecase __[up to 2 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
+   
+8. Replace Algoritmia by your own webservice server __[up to 2 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
+   
+   
+9. Manipulate objects without the totem __[up to 3 points]__ 
+   
+10.  ~~Make it work on the real robot __[up to 2 points]__~~ 
+    
+
+**To get your credit, you MUST make at least 1 commit per person (not per group) per project slot (every 4 hours)**
 
 ## Work to give back
 - A 30s video on your youtube channel
-- Your code commented and nicely architectured
-- A presentation support of your work (pdf/ppt/pptx)
-  - Introduction with your screenshots (physical environment and HRI)
-  - show your video
-  - describe an algorithm (e.g. find object location)
-  - explain your bonus work
-  - Individual repartition (who did what and how much)
-- A Readme file with:
-  - Team member names
-  - youtube link(s)
-  - **edited the 11th of June** : github link (optional)
-  - sources
-  - Bonus number(s) with its/their status (e.g. draft, almost done, done)
+- On your GitLab repository
+  - Your code commented and nicely architectured
+  - A Readme file with (markdown format):
+    - Team member names
+    - youtube link(s)
+    - github links with your contribution on forked projects (bonus 1, 2, 3, 4 & 6 only )
+    - sources
+    - Bonus number(s) with its/their status (e.g. draft, almost done, done)
+  - A presentation support of your work (pdf/ppt/pptx)
+    - Introduction with your screenshots (physical environment and HRI)
+    - show your video
+    - describe an algorithm (e.g. find object location)
+    - explain your bonus work
+    - Individual repartition (who did what and how much) 
+  - Tag your last commit with the label "final" (don't know how to tag ? [click here](https://docs.gitlab.com/ee/university/training/topics/tags.html))
+  - For bonus 1, 2, 3, 4, 6 : [Follow this](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
-**edited the 11th of June** :
-- [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip)
-- Presentation : 4 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (not graded)
-- [**SUBMIT YOUR WORK HERE**](https://e-campus.cpe.fr/mod/assignment/view.php?id=33917) with this format : NOM1_NOM2_NOM3_NUMERO-QUESTION-BONUS.ZIP
-- If you introduce your work the **11th**, you must submit your work the 11th **before 2pm**. If you introduce your work the **12th**, you must submit your work the 12th **before 8am**
 
+
+<!--- - [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip) -->
+- Presentation : 7 minutes per person + 30s video + 5mn for the questions + 5mn to give your opinion on this semester (last topic not graded)
+
+
+<!---
 ## SCHEDULE
 
 SLOT  | ROOM | GROUP
 ------------- | ------------- | -------------
 - |- | -
-
+-->
 
