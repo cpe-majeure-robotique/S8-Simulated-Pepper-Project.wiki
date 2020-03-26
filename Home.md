@@ -46,16 +46,18 @@ However you can add points with one or more of the following contribution:
 
 5. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__
 
-6. Contribution to [qibullet](https://github.com/cpe-majeure-robotique/qibullet.git) __[up to 2 points]__ : Add voice synthesis
+5. Add voice recognition so that users can either click on tablet or use voice orders for each step of the scenario  __[up to 4 points]__
 
-7. Make a beautiful usecase __[up to 2 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
+7. Contribution to [qibullet](https://github.com/cpe-majeure-robotique/qibullet.git) __[up to 2 points]__ : Add voice synthesis
+
+8. Make a beautiful usecase __[up to 2 points]__ : Create a beautiful world, with an enhanced scenario, and an enhanced HRI
    
-8. Replace Algoritmia by your own webservice server __[up to 2 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
+9. Replace Algoritmia by your own webservice server __[up to 2 points]__ : Use darknet/yolo with a webserver among flask/tornado/django. Your code must be in python.
    
    
-9. Manipulate objects without the totem __[up to 3 points]__ 
+10. Manipulate objects without the totem __[up to 3 points]__ 
    
-10.  ~~Make it work on the real robot __[up to 2 points]__~~ 
+11.  ~~Make it work on the real robot __[up to 2 points]__~~ 
     
 
 **To get your credit, you MUST make at least 1 commit per person (not per group) per project slot (every 4 hours)**
@@ -67,7 +69,7 @@ However you can add points with one or more of the following contribution:
   - A Readme file with (markdown format):
     - Team member names
     - youtube link(s)
-    - github links with your contribution on forked projects (bonus 1, 2, 3, 4 & 6 only )
+    - github links with your contribution on forked projects (bonus 1, 2, 3, 4 & 7 only )
     - sources
     - Bonus number(s) with its/their status (e.g. draft, almost done, done)
   - A presentation support of your work (pdf/ppt/pptx)
@@ -77,7 +79,7 @@ However you can add points with one or more of the following contribution:
     - explain your bonus work
     - Individual repartition (who did what and how much) 
   - Tag your last commit with the label "final" (don't know how to tag ? [click here](https://docs.gitlab.com/ee/university/training/topics/tags.html))
-  - For bonus 1, 2, 3, 4, 6 : [Follow this](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
+  - For bonus 1, 2, 3, 4, 7 : [Follow this](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/) to contribute to github projects
 
 
 
