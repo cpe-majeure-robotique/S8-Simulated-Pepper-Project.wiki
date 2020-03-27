@@ -1,14 +1,20 @@
 # QiBullet Simulator
 
-## Install 
+## Install qibullet
 
+qibullet 1.0.12 is already installed
+
+qibullet doesn't work in the project setting above `version 1.3.0`
+
+If you want to (re)install a specific version, follow this example :
 ```bash
-python -m pip install --user qibullet
+python -m pip install --user qibullet==1.3.0
 ```
 or 
 ```bash
 git clone https://github.com/ProtolabSBRE/qibullet.git
 cd qibullet
+git checkout tags/1.3.0 -b cpe # Creates a branch 'cpe' with the content of the tag 1.3.0
 python setup.py install --user
 ```
 
@@ -22,12 +28,14 @@ Please refer to [the official wiki of qibullet](https://github.com/ProtolabSBRE/
 ### Existing objects
 
 Existing objects can be found at this location: 
+<!--->
 ```bash
 /softwares/INFO/Pepper/python/python-2.7.16/lib/python2.7/site-packages/pybullet_data
 ```
 or (if you installed qibullet in your user session):
+-->
 ```bash
-~/.local/lib/python2.7/site-packages/pybullet-2.5.0-py2.7-linux-x86_64.egg/pybullet_data
+~/.local/lib/python2.7/site-packages/pybullet-2.5.0-py2.7-linux-x86_64.egg/pybullet_data # change version numbers if needed ...
 ```
 
 ### Understand URDF files
