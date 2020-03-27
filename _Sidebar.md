@@ -1,8 +1,8 @@
 
-* [Home](https://github.com/angular/angular.js/wiki/Home)
+* [Home](https://github.com/cpe-majeure-robotique/S8-Simulated-Pepper-Project/wiki/Home)
   
-* [Install](https://github.com/angular/angular.js/wiki/Install)
+* [Install](https://github.com/cpe-majeure-robotique/S8-Simulated-Pepper-Project/wiki/Install)
 
-* [QiBullet](https://github.com/angular/angular.js/wiki/QiBullet-Simulator)
+* [QiBullet](https://github.com/cpe-majeure-robotique/S8-Simulated-Pepper-Project/wiki/QiBullet-Simulator)
   
-* [Tablet Simulator](https://github.com/angular/angular.js/wiki/Tablet-Simulator)
+* [Tablet Simulator](https://github.com/cpe-majeure-robotique/S8-Simulated-Pepper-Project/wiki/Tablet-Simulator)
