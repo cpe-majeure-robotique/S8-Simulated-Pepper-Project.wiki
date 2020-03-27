@@ -33,7 +33,7 @@ The project environment is composed of:
   - Release the object in/on the storage location
 
 ## Assessment and Bonus
-Developping the project main topic allow you to get the mark **9/20**.  
+Developping the project main topic allow you to get the mark **9 / 20**.  
 However you can add points with one or more of the following contribution:
 
 1. Contribution to [python_pepper_kinematics](https://github.com/cpe-majeure-robotique/python_pepper_kinematics.git) __[up to 9 points]__ : Add orientation, body limits, approximate nearest available invert kinematics  
@@ -42,7 +42,7 @@ However you can add points with one or more of the following contribution:
    
 3. Display the [naoqi-tablet-simulator](https://gitlab.com/davidvivier/naoqi-tablet-simulator) web page into the simulated robot tablet (with tactile) __[up to 8 points]__
 
-4. Contribute to [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) __[up to 7 points]__
+4. Contribute to [naoqibulletWrapper](https://github.com/m0rph03nix/NaoqibulletWrapper) __[up to 7 points]__ : Add every features needed for the project (lasers, camera, posture, dialog voice interface)
 
 5. Grasp objects with unknown position thanks to the 3D camera __[up to 5 points]__
 
