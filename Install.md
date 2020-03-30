@@ -6,4 +6,21 @@ Download the Virtual Machine :
 * :warning: password required to enter session! Password given on eCampus / Slack
 * Look at the softbankRobotics folder in /home/tp
 
-# 
+# Enhance your VM capabilities (copy/paste, shared folder, ...)
+To work in better conditions, install VBoxGuestAdditions. It's up to you to do it because it depends on your own VBox version. It worth install it for not being able to copy/paste between host and VM is so much pain in the neck !
+- Check your virtual Box version (e.g. mine is 6.0.14)
+- Inside your VM, get VBoxGuestAdditions_6.0.14.iso on internet. Of course replace 6.0.14 by your own VirtualBox version number !
+- Now create a path for the mounted iso file :
+```bash
+sudo mkdir /media/iso
+```
+- Mount it:
+```bash
+sudo mount /path/to/VBoxGuestAdditions_x.y.z.iso /media/iso -o loop #change file path and name
+```
+- Install additionnal tools:
+```bash
+cd /mount/iso
+sudo ./VBoxLinuxAdditions.run
+```
+- Reboot VM and enjoy :)
