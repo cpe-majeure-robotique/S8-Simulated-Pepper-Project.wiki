@@ -7,7 +7,7 @@ Download the Virtual Machine :
 * Look at the softbankRobotics folder in /home/tp
 
 # Enhance your VM capabilities (copy/paste, shared folder, ...)
-To work in better conditions, install VBoxGuestAdditions. It's up to you to do it because it depends on your own VBox version. It worth install it for not being able to copy/paste between host and VM is so much pain in the neck !
+To work in better conditions, install VBoxGuestAdditions. It's up to you to do it because it depends on your own VBox version. It worth installing it, for not being able to copy/paste between host and guest system is such a pain in the neck !
 - Check your virtual Box version (e.g. mine is 6.0.14)
 - Inside your VM, get VBoxGuestAdditions_6.0.14.iso on internet. Of course replace 6.0.14 by your own VirtualBox version number !
 - Now create a path for the mounted iso file :
@@ -30,3 +30,9 @@ sudo usermod -aG vboxsf tp
 ```
 
 - Reboot VM and enjoy :)
+
+
+# Edit your code
+
+The default test editor of Xubuntu is MousePad. There is no Visual Studio Code installed...  
+You can either install the IDE of your choice... or you can use an IDE of your host system and share the project folder between host and guest system.
