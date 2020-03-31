@@ -23,7 +23,7 @@ sudo mount /path/to/VBoxGuestAdditions_x.y.z.iso /media/iso -o loop #change file
 ```
 - Install additionnal tools:
 ```bash
-cd /mount/iso
+cd /media/iso
 sudo ./VBoxLinuxAdditions.run
 ```
 - In the "Shared Folders" (Dossiers Partagés) menu, add the folders of your choice and mount them in /media/WhateverYouWant
