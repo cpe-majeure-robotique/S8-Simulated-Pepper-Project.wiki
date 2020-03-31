@@ -42,6 +42,7 @@ Remove shadows in the pybullet simulator :
 ```
 
 ## Algorithmia
+Example :  
 ```python
 text_file = "data://fabrice/images_directory/IMG_tmp.png"
 client = Algorithmia.client(apiKey)
