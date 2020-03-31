@@ -37,5 +37,5 @@ sudo usermod -aG vboxsf tp
 
 # Edit your code
 
-The default test editor of Xubuntu is MousePad. There is no Visual Studio Code installed...  
-You can either install the IDE of your choice... or you can use an IDE of your host system and share the project folder between host and guest system.
+The default text editor of Xubuntu is MousePad. There is no Visual Studio Code installed...  
+You can either install the editor of your choice... or you can use an editor of your host system and share the project folder between host and guest system.
