@@ -27,6 +27,7 @@ cd /media/iso
 sudo ./VBoxLinuxAdditions.run
 ```
 - In the "Shared Folders" (Dossiers Partagés) menu, add the folders of your choice and mount them in /media/WhateverYouWant
+- Reboot your VM 
 - Allow your session "tp" to access shared folders of your host system. Run in the VM : 
 ```bash
 sudo usermod -aG vboxsf tp
