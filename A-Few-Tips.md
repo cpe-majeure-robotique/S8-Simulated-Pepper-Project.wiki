@@ -1,6 +1,11 @@
 # A few tips
 
-
+## VM virtual env 
+A virtual environnement is already set up in the softbankRobotics directory. To activate it run :
+``` bash 
+source ~/softbankRobotics/venv/bin/activate
+```
+Use it to install python packages without messing up the VM. You can remove it or create another one.
 
 
 ## Robot
