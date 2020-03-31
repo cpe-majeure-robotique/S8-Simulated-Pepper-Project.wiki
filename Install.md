@@ -6,6 +6,9 @@ Download the Virtual Machine :
 * :warning: password required to enter session! Password given on eCampus / Slack
 * Look at the softbankRobotics folder in /home/tp
 
+# Fit your VM performances to your computer
+Change RAM, CPU and graphic acceleration in the VM settings with "max of green" for each slidebar (usualy half of your computer ressources)
+
 # Enhance your VM capabilities (copy/paste, shared folder, ...)
 To work in better conditions, install VBoxGuestAdditions. It's up to you to do it because it depends on your own VBox version. It worth installing it, for not being able to copy/paste between host and guest system is such a pain in the neck !
 - Check your virtual Box version (e.g. mine is 6.0.14)
