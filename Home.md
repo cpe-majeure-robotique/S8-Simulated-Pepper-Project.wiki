@@ -84,8 +84,7 @@ However you can add points with one or more of the following contribution:
 
 
 <!--- - [Template](https://e-campus.cpe.fr/file.php/5210/TOTO_JOHN_TONY_5_8.zip) -->
-- Presentation : 7 minutes per person + 30s to 1'30s video + 5mn for the questions + 5mn to give your opinion on this semester (last topic not graded)
-
+- Presentation : 7 minutes per person + 30s to 1'30s video + 5mn for the questions 
 
 <!---
 ## SCHEDULE
